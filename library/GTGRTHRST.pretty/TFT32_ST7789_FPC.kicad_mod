@@ -1,0 +1,258 @@
+(footprint "TFT32_ST7789_FPC"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Solder pads for GoldenMorning 3.2in ST7789 10P 1.0mm pitch FPC (welding-type fingers, used with the tail folded under the module). Origin: pin-1 pad centre. Pads 0.6 x 3.0 mm.")
+	(tags "TFT LCD ST7789 SPI display 3.2 GoldenMorning FPC 10P")
+	(property "Reference" "REF**"
+		(at -2.5 3.5 0)
+		(layer "F.SilkS")
+		(uuid "a632a2dc-c7d9-45fd-b338-fd0fc7bc702a")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "TFT32_ST7789_FPC"
+		(at 4.5 -3.8 0)
+		(layer "F.Fab")
+		(uuid "39d85dff-b9cb-45c9-8b21-3fbd9bd2588d")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "GoldenMorning 3.2in TFT mechanical drawing (user-provided)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dff83832-b075-4c18-bad6-3d13721bfb6e")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Solder pads for GoldenMorning 3.2in ST7789 10P 1.0mm pitch FPC (welding-type fingers, used with the tail folded under the module). Origin: pin-1 pad centre. Pads 0.6 x 3.0 mm."
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "460258cb-3f38-4d5b-84b4-ba7af43ad5f3")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_poly
+		(pts
+			(xy -1 0)
+			(xy -1.7 0.5)
+			(xy -1.7 -0.5)
+		)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "82e47cbd-cf2c-4ce6-993f-27e985bc9679")
+	)
+	(fp_poly
+		(pts
+			(xy -1 0)
+			(xy -1.7 0.5)
+			(xy -1.7 -0.5)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "1cddb8aa-33b5-460d-a2f5-78e8acc73ba0")
+	)
+	(fp_line
+		(start -2.7 1.75)
+		(end 11.7 1.75)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b6bf858c-138a-4722-a68d-0795fffefee2")
+	)
+	(fp_line
+		(start -2.7 1.75)
+		(end -2.7 -1.75)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d258ad7b-dd1f-4faf-9d08-a2c74a9ca197")
+	)
+	(fp_line
+		(start 11.7 1.75)
+		(end 11.7 -1.75)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "da8557ed-ccdc-40cd-a7d7-5e418ab8677b")
+	)
+	(fp_line
+		(start -2.5 1)
+		(end 11.5 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a8fd449f-0071-4c62-b93b-31bb54c609fc")
+	)
+	(fp_line
+		(start 11.5 1)
+		(end 11.5 -4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "775a7382-41db-4240-bedc-63eacf9ab838")
+	)
+	(fp_line
+		(start 11.5 -4)
+		(end -2.5 -4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b61ce4ae-3cb2-423e-af35-ffc449021910")
+	)
+	(fp_line
+		(start -2.5 -4)
+		(end -2.5 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3cb8dbe8-4d9c-4972-8bd8-03eeff51f097")
+	)
+	(fp_text user "P1"
+		(at -1.8 0 0)
+		(layer "F.Fab")
+		(uuid "28e0c793-1cc2-46c4-983e-0e7e21ac2dc2")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(fp_text user "10P 1.0mm"
+		(at 4.5 -5 0)
+		(layer "F.Fab")
+		(uuid "ecd4764b-2ce7-42cb-bdfa-e93b27cdda53")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(fp_rect
+		(start -3 -4.5)
+		(end 12 2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "984677d6-1bf4-4dd2-8124-acf6e8e241e3")
+	)
+	(pad "1" smd roundrect
+		(at 0 0)
+		(size 0.6 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "e72e5ebc-e601-4c0d-b3f2-e3b4a065c848")
+	)
+	(pad "2" smd roundrect
+		(at 1 0)
+		(size 0.6 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "1c1d3b20-0059-46b6-b25b-69a376487b02")
+	)
+	(pad "3" smd roundrect
+		(at 2 0)
+		(size 0.6 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "87d87d36-42c1-4b6b-a1b1-8af6ee24be9b")
+	)
+	(pad "4" smd roundrect
+		(at 3 0)
+		(size 0.6 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "306460a8-6b12-4569-8571-964dd1fd9c92")
+	)
+	(pad "5" smd roundrect
+		(at 4 0)
+		(size 0.6 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "b6f1bbc5-7841-4e8c-af42-b61d2cfbbff1")
+	)
+	(pad "6" smd roundrect
+		(at 5 0)
+		(size 0.6 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "6240b74c-6eac-45b3-bfaf-81076e3108d4")
+	)
+	(pad "7" smd roundrect
+		(at 6 0)
+		(size 0.6 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "f97f0564-1c38-410e-bbb6-f92449fefb0c")
+	)
+	(pad "8" smd roundrect
+		(at 7 0)
+		(size 0.6 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "92c85c45-c183-4012-8148-9a463e87c76f")
+	)
+	(pad "9" smd roundrect
+		(at 8 0)
+		(size 0.6 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "221c2995-d8ac-4fdd-85df-9bbc95f0f743")
+	)
+	(pad "10" smd roundrect
+		(at 9 0)
+		(size 0.6 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "b622f381-e8b6-45ed-a426-2745c51322a3")
+	)
+	(embedded_fonts no)
+)

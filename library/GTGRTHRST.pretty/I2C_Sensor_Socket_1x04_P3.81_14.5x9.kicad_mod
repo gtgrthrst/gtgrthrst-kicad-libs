@@ -1,0 +1,196 @@
+(footprint "I2C_Sensor_Socket_1x04_P3.81_14.5x9"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "J2 I2C expansion: 15EDGR-3.81 4P right-angle pluggable header, 3.81 mm pitch (5V0, SDA, SCL, GND), drill 1.4. Body 16.04 x 9.2 x 7.0 mm: pad row 1.3 mm in from the rear face, plug opening on the +y side. Origin: pin-1 pad centre.")
+	(tags "I2C 15EDGR 3.81mm pluggable terminal right angle")
+	(property "Reference" "REF**"
+		(at 5.715 9.3 0)
+		(layer "F.SilkS")
+		(uuid "190f80f7-69d4-42f1-8435-51cfe5019855")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "I2C_Sensor_Socket_1x04_P3.81_14.5x9"
+		(at 5.715 10.8 0)
+		(layer "F.Fab")
+		(uuid "52216f5d-7052-40e2-9a36-3a3b4f1ff7a7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fc4121a7-ce55-485d-a8e0-18dd32955376")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "15EDGR-3.81 4P right-angle pluggable header, 16.04x9.2"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "294edc7d-d0cb-48d5-a520-b6a2c307cec6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -2.305 -1.3)
+		(end 13.735 7.9)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "6a216a1a-11d2-42f8-a330-d7ebdc110279")
+	)
+	(fp_rect
+		(start -2.305 -1.3)
+		(end 13.735 7.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "6bd589a1-aeea-42f6-8727-f0dae1285e50")
+	)
+	(fp_rect
+		(start -2.555 -1.55)
+		(end 13.985 8.15)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "245d84fc-cfad-4872-92c6-72a1dd774bd8")
+	)
+	(fp_poly
+		(pts
+			(xy -2.605 0)
+			(xy -3.205 -0.5)
+			(xy -3.205 0.5)
+		)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "2ec1913e-b122-4784-957b-e68834b1b807")
+	)
+	(fp_text user "5V0"
+		(at 0.0 -2.5 0)
+		(layer "F.SilkS")
+		(uuid "0a3d81ef-6945-49d0-b64b-0380a865a243")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "SDA"
+		(at 3.81 -2.5 0)
+		(layer "F.SilkS")
+		(uuid "0d3d21ca-b8c3-4983-b5bd-c73175539618")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "SCL"
+		(at 7.62 -2.5 0)
+		(layer "F.SilkS")
+		(uuid "5c452b8b-cdf2-4549-b9ac-040f013c4d7f")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "GND"
+		(at 11.43 -2.5 0)
+		(layer "F.SilkS")
+		(uuid "19664386-4885-4fea-9e71-e47cbfbf1a0f")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "15EDGR-3.81 4P 16.04x9.2 (plug opens to the left edge)"
+		(at 5.715 4.6 0)
+		(layer "F.Fab")
+		(uuid "fff6f8a6-42c1-4da3-b44d-61e1db05b7dd")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0.0 0)
+		(size 2.3 2.3)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "2ceceacc-9a04-4278-af59-382a9a90b0b6")
+	)
+	(pad "2" thru_hole circle
+		(at 3.81 0)
+		(size 2.3 2.3)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e7c85332-5e58-4a67-9495-7449de4f8829")
+	)
+	(pad "3" thru_hole circle
+		(at 7.62 0)
+		(size 2.3 2.3)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "17ef6aad-190c-40f1-ad13-6a229b36b24f")
+	)
+	(pad "4" thru_hole circle
+		(at 11.43 0)
+		(size 2.3 2.3)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1f93f799-265e-494e-a4ca-a15156dfd9bb")
+	)
+	
+	
+	(embedded_fonts no)
+
+	(model "${GTGRTHRST_3DMODELS}/15EDGR-3.81-4P/3d/15EDGR-3.81-4P.wrl" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
+	(model "${GTGRTHRST_3DMODELS}/15EDGR-3.81-4P/3d/15EDGR-3.81-4P.step" (hide yes) (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
+)

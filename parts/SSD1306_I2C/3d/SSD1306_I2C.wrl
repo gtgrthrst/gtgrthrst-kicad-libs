@@ -1,0 +1,79 @@
+#VRML V2.0 utf8
+# SSD1306_I2C (scaled by 1/2.54 for KiCad 10)
+Transform {
+  translation 0.00000 4.70472 0.50000
+  children [ Shape {
+    appearance Appearance { material Material {
+      diffuseColor 0.100 0.100 0.110
+      specularColor 0.150 0.150 0.150
+      shininess 0.20
+    } }
+    geometry Box { size 4.00000 1.00000 1.00000 }
+  } ]
+}
+Transform {
+  translation 0.00000 -0.01969 1.31496
+  children [ Shape {
+    appearance Appearance { material Material {
+      diffuseColor 0.060 0.220 0.550
+      specularColor 0.200 0.200 0.250
+      shininess 0.30
+    } }
+    geometry Box { size 10.70866 10.66929 0.62992 }
+  } ]
+}
+Transform {
+  translation 0.00000 -0.49213 1.92520
+  children [ Shape {
+    appearance Appearance { material Material {
+      diffuseColor 0.030 0.050 0.090
+      specularColor 0.500 0.550 0.600
+      shininess 0.80
+    } }
+    geometry Box { size 9.76378 6.88976 0.59055 }
+  } ]
+}
+Transform {
+  translation -1.50000 4.70472 0.29528
+  children [ Shape {
+    appearance Appearance { material Material {
+      diffuseColor 0.850 0.680 0.220
+      specularColor 0.600 0.500 0.200
+      shininess 0.60
+    } }
+    geometry Box { size 0.25197 0.25197 2.95276 }
+  } ]
+}
+Transform {
+  translation -0.50000 4.70472 0.29528
+  children [ Shape {
+    appearance Appearance { material Material {
+      diffuseColor 0.850 0.680 0.220
+      specularColor 0.600 0.500 0.200
+      shininess 0.60
+    } }
+    geometry Box { size 0.25197 0.25197 2.95276 }
+  } ]
+}
+Transform {
+  translation 0.50000 4.70472 0.29528
+  children [ Shape {
+    appearance Appearance { material Material {
+      diffuseColor 0.850 0.680 0.220
+      specularColor 0.600 0.500 0.200
+      shininess 0.60
+    } }
+    geometry Box { size 0.25197 0.25197 2.95276 }
+  } ]
+}
+Transform {
+  translation 1.50000 4.70472 0.29528
+  children [ Shape {
+    appearance Appearance { material Material {
+      diffuseColor 0.850 0.680 0.220
+      specularColor 0.600 0.500 0.200
+      shininess 0.60
+    } }
+    geometry Box { size 0.25197 0.25197 2.95276 }
+  } ]
+}

@@ -1,0 +1,72 @@
+#VRML V2.0 utf8
+# BP5N_2025_AC220to5V (scaled by 1/2.54 for KiCad 10)
+Transform {
+  translation 0.00000 3.93701 2.95276
+  children [ Shape {
+    appearance Appearance { material Material {
+      diffuseColor 0.150 0.160 0.180
+      specularColor 0.250 0.250 0.250
+      shininess 0.30
+    } }
+    geometry Box { size 9.84252 7.87402 5.90551 }
+  } ]
+}
+Transform {
+  translation 0.00000 3.93701 5.92520
+  children [ Shape {
+    appearance Appearance { material Material {
+      diffuseColor 0.850 0.870 0.900
+      specularColor 0.100 0.100 0.100
+      shininess 0.10
+    } }
+    geometry Box { size 7.87402 5.90551 0.03937 }
+  } ]
+}
+Transform {
+  translation -3.93701 2.95276 -0.68898
+  rotation 1 0 0 1.5707963
+  children [ Shape {
+    appearance Appearance { material Material {
+      diffuseColor 0.760 0.780 0.800
+      specularColor 0.600 0.600 0.600
+      shininess 0.70
+    } }
+    geometry Cylinder { radius 0.17717 height 1.37795 }
+  } ]
+}
+Transform {
+  translation -3.93701 4.92126 -0.68898
+  rotation 1 0 0 1.5707963
+  children [ Shape {
+    appearance Appearance { material Material {
+      diffuseColor 0.760 0.780 0.800
+      specularColor 0.600 0.600 0.600
+      shininess 0.70
+    } }
+    geometry Cylinder { radius 0.17717 height 1.37795 }
+  } ]
+}
+Transform {
+  translation 3.93701 2.95276 -0.68898
+  rotation 1 0 0 1.5707963
+  children [ Shape {
+    appearance Appearance { material Material {
+      diffuseColor 0.760 0.780 0.800
+      specularColor 0.600 0.600 0.600
+      shininess 0.70
+    } }
+    geometry Cylinder { radius 0.17717 height 1.37795 }
+  } ]
+}
+Transform {
+  translation 3.93701 0.98425 -0.68898
+  rotation 1 0 0 1.5707963
+  children [ Shape {
+    appearance Appearance { material Material {
+      diffuseColor 0.760 0.780 0.800
+      specularColor 0.600 0.600 0.600
+      shininess 0.70
+    } }
+    geometry Cylinder { radius 0.17717 height 1.37795 }
+  } ]
+}
